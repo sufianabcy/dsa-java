@@ -12,3 +12,4 @@
 | 17 Dec | 724 Find Pivot Index | Prefix sums (left sum vs right sum) | hints | Index j is the pivot when the left sum prefix[j] equals the right sum total - prefix[j+1]; return the first j that works. |
 | 17 Dec | 560 Subarray Sum Equals K | Prefix sums + hash map (count of each running sum) | hints, re-solve | At each running sum, add how many earlier sums equal sum - k (getOrDefault 0), then record the sum by adding 1 to its count; start the map with {0:1}. Still fuzzy: re-solve from a blank file. |
 | 18 Dec | 560 Subarray Sum Equals K (re-solve, running sum) | Prefix sums + hash map | yes, one hint (line order) | Update the running sum first, then look up sum - k, then record the sum; no prefix array needed. |
+| 19 Dec | 217 Contains Duplicate | Hashing, seen set | yes | Keep a HashSet of numbers seen so far; the first number already in the set is a duplicate. O(n) time, O(n) space. |
