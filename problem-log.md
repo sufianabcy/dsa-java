@@ -14,3 +14,4 @@
 | 18 Dec | 560 Subarray Sum Equals K (re-solve, running sum) | Prefix sums + hash map | yes, one hint (line order) | Update the running sum first, then look up sum - k, then record the sum; no prefix array needed. |
 | 19 Dec | 217 Contains Duplicate | Hashing, seen set | yes | Keep a HashSet of numbers seen so far; the first number already in the set is a duplicate. O(n) time, O(n) space. |
 | 29 Dec | Subset Sum (Smart Interviews) | Recursion, take or skip | hints | Remember only idx and the sum so far; at the end return sum == k; a call is true if take or skip is true. 30 of 150 points: 2^N is too slow for N = 100, so add a memo table later. |
+| 29 Dec | 22 Generate Parentheses | Recursion, a choice allowed only sometimes | hints | Write ( only while open < n/2 and ) only while close < open. Many answers, so use void and add each finished string to a shared list instead of returning it. |
